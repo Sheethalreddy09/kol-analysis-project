@@ -1,0 +1,50 @@
+[
+    {
+        "name": "Paolo Giudici",
+        "affiliation": "University of Pavia",
+        "domain": "AI-Driven Financial Risk Analytics",
+        "main_focus": "Explainable AI in credit risk management",
+        "research_interests": [
+            "Explainable AI",
+            "Credit Risk Management",
+            "Financial Technology",
+            "Similarity Networks"
+        ],
+        "top_publications": [
+            "Explainable Machine Learning in Credit Risk Management"
+        ],
+        "summary": "Paolo Giudici works on explainable AI methods for credit risk management, especially using machine learning, Shapley values and similarity networks to explain borrower risk."
+    },
+    {
+        "name": "Bertrand Hassani",
+        "affiliation": "University College London / Capgemini Consulting",
+        "domain": "AI-Driven Financial Risk Analytics",
+        "main_focus": "Machine learning and deep learning for credit risk",
+        "research_interests": [
+            "Credit Risk",
+            "Machine Learning",
+            "Deep Learning",
+            "Financial Regulation"
+        ],
+        "top_publications": [
+            "Credit Risk Analysis Using Machine and Deep Learning Models"
+        ],
+        "summary": "Bertrand Hassani works on credit risk analysis using machine learning and deep learning models, with focus on loan default prediction, financial regulation and model comparison."
+    },
+    {
+        "name": "Andrew W. Lo",
+        "affiliation": "MIT Sloan School of Management",
+        "domain": "AI-Driven Financial Risk Analytics",
+        "main_focus": "Machine learning for consumer credit risk",
+        "research_interests": [
+            "Consumer Credit Risk",
+            "Machine Learning",
+            "Credit Card Delinquency Prediction",
+            "Systemic Risk Analytics"
+        ],
+        "top_publications": [
+            "Consumer Credit Risk Models via Machine-Learning Algorithms"
+        ],
+        "summary": "Andrew W. Lo works on applying machine learning techniques to consumer credit risk, using transaction data and credit bureau data to forecast delinquency, defaults and systemic risk."
+    }
+]
